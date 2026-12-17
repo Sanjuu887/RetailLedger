@@ -1,0 +1,1077 @@
+{
+  "executive_kpis": {
+    "total_records": 73100,
+    "valid_forecast_records": 72427,
+    "negative_forecast_count": 673,
+    "zero_forecast_count": 0,
+    "invalid_or_zero_forecast_count": 673,
+    "unique_dates": 731,
+    "complete_months": 24,
+    "total_units_sold": 9975582,
+    "total_units_ordered": 8041327,
+    "total_inventory_units_sum": 20063748,
+    "avg_inventory_per_sku_store_day": 274.47,
+    "avg_units_sold_per_sku_store_day": 136.46,
+    "gross_revenue": 550228884.91,
+    "discount_leakage": 55257528.65,
+    "discount_leakage_pct": 10.04,
+    "net_revenue": 494971356.26,
+    "weighted_avg_net_price": 49.62,
+    "overall_sell_through_pct": 49.72,
+    "inventory_depletion_days_count": 369,
+    "understocked_only_days_count": 2351,
+    "shortage_exposed_days_count": 2585,
+    "depletion_and_understocked_overlap_count": 234,
+    "total_at_risk_days_count": 2720,
+    "zero_sales_days_count": 360,
+    "stock_health_counts": {
+      "Balanced": 35341,
+      "Overstocked (>2x Forecast)": 34366,
+      "Understocked (< Forecast)": 2351,
+      "Invalid/Zero Forecast": 673,
+      "Inventory Depletion (100% Sold)": 369
+    },
+    "stock_health_pct_all_records": {
+      "Balanced": 48.35,
+      "Overstocked (>2x Forecast)": 47.01,
+      "Understocked (< Forecast)": 3.22,
+      "Invalid/Zero Forecast": 0.92,
+      "Inventory Depletion (100% Sold)": 0.5
+    },
+    "stock_health_pct_valid_forecast_only": {
+      "Balanced": 48.8,
+      "Overstocked (>2x Forecast)": 47.45,
+      "Understocked (< Forecast)": 3.25,
+      "Inventory Depletion (100% Sold)": 0.51
+    },
+    "forecast_mae": 8.338,
+    "forecast_rmse": 10.015,
+    "forecast_mean_bias": 5.03,
+    "forecast_status_counts": {
+      "Over-Forecasted": 48783,
+      "Under-Forecasted": 24292,
+      "Exact": 25
+    },
+    "total_shortage_units": 17293.56,
+    "total_excess_units_above_1x_valid": 9600925.64,
+    "total_excess_units_above_1x_overstocked": 7129570.72,
+    "total_excess_units_above_2x_overstocked": 4613287.44
+  },
+  "store_summary": [
+    {
+      "Store_ID": "S005",
+      "Records": 14620,
+      "Units_Sold": 2010176,
+      "Net_Revenue": 100503635.92,
+      "Gross_Revenue": 111713826.32,
+      "Discount_Amount": 11210190.4,
+      "Avg_Inventory": 276.5,
+      "Total_Inventory": 4042495,
+      "Units_Ordered": 1608902,
+      "Inventory_Depletion_Days": 78,
+      "Understocked_Days": 527,
+      "Forecast_MAE": 8.36,
+      "Sell_Through_Pct": 49.73,
+      "Rev_Share_Pct": 20.3
+    },
+    {
+      "Store_ID": "S003",
+      "Records": 14620,
+      "Units_Sold": 2022696,
+      "Net_Revenue": 100034398.59,
+      "Gross_Revenue": 111318414.04,
+      "Discount_Amount": 11284015.45,
+      "Avg_Inventory": 276.87,
+      "Total_Inventory": 4047873,
+      "Units_Ordered": 1605039,
+      "Inventory_Depletion_Days": 66,
+      "Understocked_Days": 506,
+      "Forecast_MAE": 8.33,
+      "Sell_Through_Pct": 49.97,
+      "Rev_Share_Pct": 20.21
+    },
+    {
+      "Store_ID": "S002",
+      "Records": 14620,
+      "Units_Sold": 1987715,
+      "Net_Revenue": 98950000.4,
+      "Gross_Revenue": 110062487.59,
+      "Discount_Amount": 11112487.19,
+      "Avg_Inventory": 273.33,
+      "Total_Inventory": 3996054,
+      "Units_Ordered": 1605169,
+      "Inventory_Depletion_Days": 68,
+      "Understocked_Days": 523,
+      "Forecast_MAE": 8.34,
+      "Sell_Through_Pct": 49.74,
+      "Rev_Share_Pct": 19.99
+    },
+    {
+      "Store_ID": "S004",
+      "Records": 14620,
+      "Units_Sold": 1979245,
+      "Net_Revenue": 98057136.66,
+      "Gross_Revenue": 108947413.59,
+      "Discount_Amount": 10890276.93,
+      "Avg_Inventory": 272.3,
+      "Total_Inventory": 3981096,
+      "Units_Ordered": 1608340,
+      "Inventory_Depletion_Days": 81,
+      "Understocked_Days": 547,
+      "Forecast_MAE": 8.34,
+      "Sell_Through_Pct": 49.72,
+      "Rev_Share_Pct": 19.81
+    },
+    {
+      "Store_ID": "S001",
+      "Records": 14620,
+      "Units_Sold": 1975750,
+      "Net_Revenue": 97426184.69,
+      "Gross_Revenue": 108186743.37,
+      "Discount_Amount": 10760558.68,
+      "Avg_Inventory": 273.34,
+      "Total_Inventory": 3996230,
+      "Units_Ordered": 1613877,
+      "Inventory_Depletion_Days": 76,
+      "Understocked_Days": 482,
+      "Forecast_MAE": 8.33,
+      "Sell_Through_Pct": 49.44,
+      "Rev_Share_Pct": 19.68
+    }
+  ],
+  "category_summary": [
+    {
+      "Category": "Furniture",
+      "Records": 14699,
+      "Units_Sold": 2025017,
+      "Net_Revenue": 100230820.09,
+      "Discount_Amount": 11280984.25,
+      "Avg_Inventory": 275.82,
+      "Total_Inventory": 4054223,
+      "Inventory_Depletion_Days": 77,
+      "Understocked_Days": 524,
+      "Forecast_MAE": 8.35,
+      "Sell_Through_Pct": 49.95,
+      "Rev_Share_Pct": 20.25
+    },
+    {
+      "Category": "Groceries",
+      "Records": 14611,
+      "Units_Sold": 2000482,
+      "Net_Revenue": 99948964.35,
+      "Discount_Amount": 11035573.85,
+      "Avg_Inventory": 275.76,
+      "Total_Inventory": 4029065,
+      "Inventory_Depletion_Days": 65,
+      "Understocked_Days": 535,
+      "Forecast_MAE": 8.33,
+      "Sell_Through_Pct": 49.65,
+      "Rev_Share_Pct": 20.19
+    },
+    {
+      "Category": "Toys",
+      "Records": 14643,
+      "Units_Sold": 1990485,
+      "Net_Revenue": 98729213.01,
+      "Discount_Amount": 10913231.18,
+      "Avg_Inventory": 273.65,
+      "Total_Inventory": 4007011,
+      "Inventory_Depletion_Days": 85,
+      "Understocked_Days": 508,
+      "Forecast_MAE": 8.39,
+      "Sell_Through_Pct": 49.68,
+      "Rev_Share_Pct": 19.95
+    },
+    {
+      "Category": "Clothing",
+      "Records": 14626,
+      "Units_Sold": 1999166,
+      "Net_Revenue": 98676776.64,
+      "Discount_Amount": 10974260.36,
+      "Avg_Inventory": 274.6,
+      "Total_Inventory": 4016267,
+      "Inventory_Depletion_Days": 69,
+      "Understocked_Days": 510,
+      "Forecast_MAE": 8.35,
+      "Sell_Through_Pct": 49.78,
+      "Rev_Share_Pct": 19.94
+    },
+    {
+      "Category": "Electronics",
+      "Records": 14521,
+      "Units_Sold": 1960432,
+      "Net_Revenue": 97385582.17,
+      "Discount_Amount": 11053479.01,
+      "Avg_Inventory": 272.51,
+      "Total_Inventory": 3957182,
+      "Inventory_Depletion_Days": 73,
+      "Understocked_Days": 508,
+      "Forecast_MAE": 8.27,
+      "Sell_Through_Pct": 49.54,
+      "Rev_Share_Pct": 19.67
+    }
+  ],
+  "region_summary": [
+    {
+      "Region": "East",
+      "Records": 18349,
+      "Units_Sold": 2511265,
+      "Net_Revenue": 124792237.73,
+      "Avg_Inventory": 275.29,
+      "Total_Inventory": 5051345,
+      "Inventory_Depletion_Days": 93,
+      "Sell_Through_Pct": 49.71,
+      "Rev_Share_Pct": 25.21
+    },
+    {
+      "Region": "South",
+      "Records": 18297,
+      "Units_Sold": 2507799,
+      "Net_Revenue": 124567384.1,
+      "Avg_Inventory": 275.31,
+      "Total_Inventory": 5037406,
+      "Inventory_Depletion_Days": 81,
+      "Sell_Through_Pct": 49.78,
+      "Rev_Share_Pct": 25.17
+    },
+    {
+      "Region": "North",
+      "Records": 18228,
+      "Units_Sold": 2484966,
+      "Net_Revenue": 123543657.42,
+      "Avg_Inventory": 274.8,
+      "Total_Inventory": 5008993,
+      "Inventory_Depletion_Days": 86,
+      "Sell_Through_Pct": 49.61,
+      "Rev_Share_Pct": 24.96
+    },
+    {
+      "Region": "West",
+      "Records": 18226,
+      "Units_Sold": 2471552,
+      "Net_Revenue": 122068077.01,
+      "Avg_Inventory": 272.47,
+      "Total_Inventory": 4966004,
+      "Inventory_Depletion_Days": 109,
+      "Sell_Through_Pct": 49.77,
+      "Rev_Share_Pct": 24.66
+    }
+  ],
+  "product_summary": [
+    {
+      "Product_ID": "P0020",
+      "Records": 3655,
+      "Units_Sold": 507708,
+      "Net_Revenue": 25502318.7,
+      "Avg_Inventory": 276.8,
+      "Total_Inventory": 1011698,
+      "Avg_Net_Price": 49.99,
+      "Inventory_Depletion_Days": 21,
+      "Understocked_Days": 130,
+      "Sell_Through_Pct": 50.18,
+      "Rev_Share_Pct": 5.15,
+      "Cum_Rev_Share_Pct": 5.15,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0011",
+      "Records": 3655,
+      "Units_Sold": 499362,
+      "Net_Revenue": 25456722.66,
+      "Avg_Inventory": 272.81,
+      "Total_Inventory": 997112,
+      "Avg_Net_Price": 51.05,
+      "Inventory_Depletion_Days": 21,
+      "Understocked_Days": 127,
+      "Sell_Through_Pct": 50.08,
+      "Rev_Share_Pct": 5.14,
+      "Cum_Rev_Share_Pct": 10.29,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0016",
+      "Records": 3655,
+      "Units_Sold": 508472,
+      "Net_Revenue": 25319507.2,
+      "Avg_Inventory": 277.51,
+      "Total_Inventory": 1014281,
+      "Avg_Net_Price": 49.31,
+      "Inventory_Depletion_Days": 16,
+      "Understocked_Days": 122,
+      "Sell_Through_Pct": 50.13,
+      "Rev_Share_Pct": 5.12,
+      "Cum_Rev_Share_Pct": 15.41,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0014",
+      "Records": 3655,
+      "Units_Sold": 507622,
+      "Net_Revenue": 25268814.14,
+      "Avg_Inventory": 277.89,
+      "Total_Inventory": 1015696,
+      "Avg_Net_Price": 50.21,
+      "Inventory_Depletion_Days": 16,
+      "Understocked_Days": 116,
+      "Sell_Through_Pct": 49.98,
+      "Rev_Share_Pct": 5.11,
+      "Cum_Rev_Share_Pct": 20.52,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0005",
+      "Records": 3655,
+      "Units_Sold": 503648,
+      "Net_Revenue": 25164516.53,
+      "Avg_Inventory": 273.04,
+      "Total_Inventory": 997968,
+      "Avg_Net_Price": 49.6,
+      "Inventory_Depletion_Days": 16,
+      "Understocked_Days": 122,
+      "Sell_Through_Pct": 50.47,
+      "Rev_Share_Pct": 5.08,
+      "Cum_Rev_Share_Pct": 25.6,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0013",
+      "Records": 3655,
+      "Units_Sold": 500619,
+      "Net_Revenue": 25117341.05,
+      "Avg_Inventory": 275.11,
+      "Total_Inventory": 1005532,
+      "Avg_Net_Price": 49.54,
+      "Inventory_Depletion_Days": 18,
+      "Understocked_Days": 143,
+      "Sell_Through_Pct": 49.79,
+      "Rev_Share_Pct": 5.07,
+      "Cum_Rev_Share_Pct": 30.67,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0015",
+      "Records": 3655,
+      "Units_Sold": 507283,
+      "Net_Revenue": 24946850.05,
+      "Avg_Inventory": 276.41,
+      "Total_Inventory": 1010272,
+      "Avg_Net_Price": 49.3,
+      "Inventory_Depletion_Days": 16,
+      "Understocked_Days": 120,
+      "Sell_Through_Pct": 50.21,
+      "Rev_Share_Pct": 5.04,
+      "Cum_Rev_Share_Pct": 35.71,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0009",
+      "Records": 3655,
+      "Units_Sold": 502086,
+      "Net_Revenue": 24829626.48,
+      "Avg_Inventory": 275.32,
+      "Total_Inventory": 1006312,
+      "Avg_Net_Price": 49.52,
+      "Inventory_Depletion_Days": 20,
+      "Understocked_Days": 140,
+      "Sell_Through_Pct": 49.89,
+      "Rev_Share_Pct": 5.02,
+      "Cum_Rev_Share_Pct": 40.73,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0007",
+      "Records": 3655,
+      "Units_Sold": 499321,
+      "Net_Revenue": 24782958.9,
+      "Avg_Inventory": 274.71,
+      "Total_Inventory": 1004077,
+      "Avg_Net_Price": 49.34,
+      "Inventory_Depletion_Days": 24,
+      "Understocked_Days": 127,
+      "Sell_Through_Pct": 49.73,
+      "Rev_Share_Pct": 5.01,
+      "Cum_Rev_Share_Pct": 45.74,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0004",
+      "Records": 3655,
+      "Units_Sold": 495501,
+      "Net_Revenue": 24729107.38,
+      "Avg_Inventory": 271.56,
+      "Total_Inventory": 992539,
+      "Avg_Net_Price": 49.95,
+      "Inventory_Depletion_Days": 15,
+      "Understocked_Days": 149,
+      "Sell_Through_Pct": 49.92,
+      "Rev_Share_Pct": 5.0,
+      "Cum_Rev_Share_Pct": 50.74,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0001",
+      "Records": 3655,
+      "Units_Sold": 498061,
+      "Net_Revenue": 24615564.5,
+      "Avg_Inventory": 272.99,
+      "Total_Inventory": 997793,
+      "Avg_Net_Price": 48.94,
+      "Inventory_Depletion_Days": 14,
+      "Understocked_Days": 124,
+      "Sell_Through_Pct": 49.92,
+      "Rev_Share_Pct": 4.97,
+      "Cum_Rev_Share_Pct": 55.71,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0006",
+      "Records": 3655,
+      "Units_Sold": 497131,
+      "Net_Revenue": 24531940.17,
+      "Avg_Inventory": 273.57,
+      "Total_Inventory": 999903,
+      "Avg_Net_Price": 49.31,
+      "Inventory_Depletion_Days": 21,
+      "Understocked_Days": 125,
+      "Sell_Through_Pct": 49.72,
+      "Rev_Share_Pct": 4.96,
+      "Cum_Rev_Share_Pct": 60.67,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0010",
+      "Records": 3655,
+      "Units_Sold": 496469,
+      "Net_Revenue": 24521869.28,
+      "Avg_Inventory": 274.92,
+      "Total_Inventory": 1004842,
+      "Avg_Net_Price": 49.81,
+      "Inventory_Depletion_Days": 21,
+      "Understocked_Days": 141,
+      "Sell_Through_Pct": 49.41,
+      "Rev_Share_Pct": 4.95,
+      "Cum_Rev_Share_Pct": 65.62,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0019",
+      "Records": 3655,
+      "Units_Sold": 497899,
+      "Net_Revenue": 24513525.76,
+      "Avg_Inventory": 274.53,
+      "Total_Inventory": 1003390,
+      "Avg_Net_Price": 49.57,
+      "Inventory_Depletion_Days": 23,
+      "Understocked_Days": 146,
+      "Sell_Through_Pct": 49.62,
+      "Rev_Share_Pct": 4.95,
+      "Cum_Rev_Share_Pct": 70.57,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0018",
+      "Records": 3655,
+      "Units_Sold": 492551,
+      "Net_Revenue": 24483515.35,
+      "Avg_Inventory": 272.54,
+      "Total_Inventory": 996129,
+      "Avg_Net_Price": 49.21,
+      "Inventory_Depletion_Days": 21,
+      "Understocked_Days": 123,
+      "Sell_Through_Pct": 49.45,
+      "Rev_Share_Pct": 4.95,
+      "Cum_Rev_Share_Pct": 75.52,
+      "ABC_Class": "A"
+    },
+    {
+      "Product_ID": "P0003",
+      "Records": 3655,
+      "Units_Sold": 493279,
+      "Net_Revenue": 24364477.82,
+      "Avg_Inventory": 274.93,
+      "Total_Inventory": 1004879,
+      "Avg_Net_Price": 49.45,
+      "Inventory_Depletion_Days": 17,
+      "Understocked_Days": 129,
+      "Sell_Through_Pct": 49.09,
+      "Rev_Share_Pct": 4.92,
+      "Cum_Rev_Share_Pct": 80.44,
+      "ABC_Class": "B"
+    },
+    {
+      "Product_ID": "P0017",
+      "Records": 3655,
+      "Units_Sold": 500510,
+      "Net_Revenue": 24330051.88,
+      "Avg_Inventory": 278.32,
+      "Total_Inventory": 1017263,
+      "Avg_Net_Price": 49.13,
+      "Inventory_Depletion_Days": 12,
+      "Understocked_Days": 121,
+      "Sell_Through_Pct": 49.2,
+      "Rev_Share_Pct": 4.92,
+      "Cum_Rev_Share_Pct": 85.36,
+      "ABC_Class": "B"
+    },
+    {
+      "Product_ID": "P0008",
+      "Records": 3655,
+      "Units_Sold": 488563,
+      "Net_Revenue": 24220928.15,
+      "Avg_Inventory": 272.77,
+      "Total_Inventory": 996992,
+      "Avg_Net_Price": 49.76,
+      "Inventory_Depletion_Days": 15,
+      "Understocked_Days": 138,
+      "Sell_Through_Pct": 49.0,
+      "Rev_Share_Pct": 4.89,
+      "Cum_Rev_Share_Pct": 90.25,
+      "ABC_Class": "B"
+    },
+    {
+      "Product_ID": "P0002",
+      "Records": 3655,
+      "Units_Sold": 487827,
+      "Net_Revenue": 24166486.15,
+      "Avg_Inventory": 271.15,
+      "Total_Inventory": 991039,
+      "Avg_Net_Price": 49.82,
+      "Inventory_Depletion_Days": 25,
+      "Understocked_Days": 128,
+      "Sell_Through_Pct": 49.22,
+      "Rev_Share_Pct": 4.88,
+      "Cum_Rev_Share_Pct": 95.13,
+      "ABC_Class": "C"
+    },
+    {
+      "Product_ID": "P0012",
+      "Records": 3655,
+      "Units_Sold": 491670,
+      "Net_Revenue": 24105234.11,
+      "Avg_Inventory": 272.51,
+      "Total_Inventory": 996031,
+      "Avg_Net_Price": 49.47,
+      "Inventory_Depletion_Days": 17,
+      "Understocked_Days": 114,
+      "Sell_Through_Pct": 49.36,
+      "Rev_Share_Pct": 4.87,
+      "Cum_Rev_Share_Pct": 100.0,
+      "ABC_Class": "C"
+    }
+  ],
+  "monthly_trend": [
+    {
+      "Year_Month": "2022-01",
+      "Days": 31,
+      "Units_Sold": 419938,
+      "Net_Revenue": 20919531.82,
+      "Gross_Revenue": 23260364.33,
+      "Avg_Inventory": 272.01,
+      "Inventory_Depletion_Days": 20,
+      "Daily_Avg_Units": 13546.4,
+      "Daily_Avg_Net_Rev": 674823.61
+    },
+    {
+      "Year_Month": "2022-02",
+      "Days": 28,
+      "Units_Sold": 391052,
+      "Net_Revenue": 19061032.68,
+      "Gross_Revenue": 21184921.8,
+      "Avg_Inventory": 275.8,
+      "Inventory_Depletion_Days": 17,
+      "Daily_Avg_Units": 13966.1,
+      "Daily_Avg_Net_Rev": 680751.17
+    },
+    {
+      "Year_Month": "2022-03",
+      "Days": 31,
+      "Units_Sold": 426073,
+      "Net_Revenue": 21522682.1,
+      "Gross_Revenue": 24004750.15,
+      "Avg_Inventory": 274.81,
+      "Inventory_Depletion_Days": 15,
+      "Daily_Avg_Units": 13744.3,
+      "Daily_Avg_Net_Rev": 694280.07
+    },
+    {
+      "Year_Month": "2022-04",
+      "Days": 30,
+      "Units_Sold": 407380,
+      "Net_Revenue": 20314401.9,
+      "Gross_Revenue": 22610666.81,
+      "Avg_Inventory": 272.19,
+      "Inventory_Depletion_Days": 9,
+      "Daily_Avg_Units": 13579.3,
+      "Daily_Avg_Net_Rev": 677146.73
+    },
+    {
+      "Year_Month": "2022-05",
+      "Days": 31,
+      "Units_Sold": 414799,
+      "Net_Revenue": 20542561.62,
+      "Gross_Revenue": 22814670.71,
+      "Avg_Inventory": 271.75,
+      "Inventory_Depletion_Days": 10,
+      "Daily_Avg_Units": 13380.6,
+      "Daily_Avg_Net_Rev": 662663.28
+    },
+    {
+      "Year_Month": "2022-06",
+      "Days": 30,
+      "Units_Sold": 415509,
+      "Net_Revenue": 20981785.87,
+      "Gross_Revenue": 23252972.33,
+      "Avg_Inventory": 278.93,
+      "Inventory_Depletion_Days": 10,
+      "Daily_Avg_Units": 13850.3,
+      "Daily_Avg_Net_Rev": 699392.86
+    },
+    {
+      "Year_Month": "2022-07",
+      "Days": 31,
+      "Units_Sold": 426628,
+      "Net_Revenue": 21293909.47,
+      "Gross_Revenue": 23598688.79,
+      "Avg_Inventory": 274.61,
+      "Inventory_Depletion_Days": 12,
+      "Daily_Avg_Units": 13762.2,
+      "Daily_Avg_Net_Rev": 686900.31
+    },
+    {
+      "Year_Month": "2022-08",
+      "Days": 31,
+      "Units_Sold": 424916,
+      "Net_Revenue": 21055280.31,
+      "Gross_Revenue": 23355216.5,
+      "Avg_Inventory": 275.25,
+      "Inventory_Depletion_Days": 17,
+      "Daily_Avg_Units": 13707.0,
+      "Daily_Avg_Net_Rev": 679202.59
+    },
+    {
+      "Year_Month": "2022-09",
+      "Days": 30,
+      "Units_Sold": 411610,
+      "Net_Revenue": 20628910.2,
+      "Gross_Revenue": 22884181.65,
+      "Avg_Inventory": 278.38,
+      "Inventory_Depletion_Days": 15,
+      "Daily_Avg_Units": 13720.3,
+      "Daily_Avg_Net_Rev": 687630.34
+    },
+    {
+      "Year_Month": "2022-10",
+      "Days": 31,
+      "Units_Sold": 426863,
+      "Net_Revenue": 21147495.44,
+      "Gross_Revenue": 23459400.16,
+      "Avg_Inventory": 275.54,
+      "Inventory_Depletion_Days": 19,
+      "Daily_Avg_Units": 13769.8,
+      "Daily_Avg_Net_Rev": 682177.27
+    },
+    {
+      "Year_Month": "2022-11",
+      "Days": 30,
+      "Units_Sold": 414535,
+      "Net_Revenue": 20719136.62,
+      "Gross_Revenue": 23117943.42,
+      "Avg_Inventory": 276.59,
+      "Inventory_Depletion_Days": 17,
+      "Daily_Avg_Units": 13817.8,
+      "Daily_Avg_Net_Rev": 690637.89
+    },
+    {
+      "Year_Month": "2022-12",
+      "Days": 31,
+      "Units_Sold": 412321,
+      "Net_Revenue": 20268136.76,
+      "Gross_Revenue": 22493540.08,
+      "Avg_Inventory": 271.94,
+      "Inventory_Depletion_Days": 13,
+      "Daily_Avg_Units": 13300.7,
+      "Daily_Avg_Net_Rev": 653810.86
+    },
+    {
+      "Year_Month": "2023-01",
+      "Days": 31,
+      "Units_Sold": 423408,
+      "Net_Revenue": 20723762.49,
+      "Gross_Revenue": 23097494.67,
+      "Avg_Inventory": 275.42,
+      "Inventory_Depletion_Days": 17,
+      "Daily_Avg_Units": 13658.3,
+      "Daily_Avg_Net_Rev": 668508.47
+    },
+    {
+      "Year_Month": "2023-02",
+      "Days": 28,
+      "Units_Sold": 385168,
+      "Net_Revenue": 19228945.53,
+      "Gross_Revenue": 21426404.76,
+      "Avg_Inventory": 273.73,
+      "Inventory_Depletion_Days": 10,
+      "Daily_Avg_Units": 13756.0,
+      "Daily_Avg_Net_Rev": 686748.05
+    },
+    {
+      "Year_Month": "2023-03",
+      "Days": 31,
+      "Units_Sold": 416522,
+      "Net_Revenue": 20944687.97,
+      "Gross_Revenue": 23353891.46,
+      "Avg_Inventory": 273.72,
+      "Inventory_Depletion_Days": 12,
+      "Daily_Avg_Units": 13436.2,
+      "Daily_Avg_Net_Rev": 675635.1
+    },
+    {
+      "Year_Month": "2023-04",
+      "Days": 30,
+      "Units_Sold": 401077,
+      "Net_Revenue": 20197977.63,
+      "Gross_Revenue": 22424518.82,
+      "Avg_Inventory": 274.71,
+      "Inventory_Depletion_Days": 18,
+      "Daily_Avg_Units": 13369.2,
+      "Daily_Avg_Net_Rev": 673265.92
+    },
+    {
+      "Year_Month": "2023-05",
+      "Days": 31,
+      "Units_Sold": 418673,
+      "Net_Revenue": 20726724.01,
+      "Gross_Revenue": 23001347.17,
+      "Avg_Inventory": 271.0,
+      "Inventory_Depletion_Days": 21,
+      "Daily_Avg_Units": 13505.6,
+      "Daily_Avg_Net_Rev": 668604.0
+    },
+    {
+      "Year_Month": "2023-06",
+      "Days": 30,
+      "Units_Sold": 405641,
+      "Net_Revenue": 20046287.81,
+      "Gross_Revenue": 22362607.17,
+      "Avg_Inventory": 274.2,
+      "Inventory_Depletion_Days": 23,
+      "Daily_Avg_Units": 13521.4,
+      "Daily_Avg_Net_Rev": 668209.59
+    },
+    {
+      "Year_Month": "2023-07",
+      "Days": 31,
+      "Units_Sold": 437919,
+      "Net_Revenue": 21306953.61,
+      "Gross_Revenue": 23687341.35,
+      "Avg_Inventory": 278.49,
+      "Inventory_Depletion_Days": 15,
+      "Daily_Avg_Units": 14126.4,
+      "Daily_Avg_Net_Rev": 687321.08
+    },
+    {
+      "Year_Month": "2023-08",
+      "Days": 31,
+      "Units_Sold": 416501,
+      "Net_Revenue": 20566569.77,
+      "Gross_Revenue": 22857794.23,
+      "Avg_Inventory": 269.82,
+      "Inventory_Depletion_Days": 20,
+      "Daily_Avg_Units": 13435.5,
+      "Daily_Avg_Net_Rev": 663437.73
+    },
+    {
+      "Year_Month": "2023-09",
+      "Days": 30,
+      "Units_Sold": 405361,
+      "Net_Revenue": 19876339.31,
+      "Gross_Revenue": 22071823.96,
+      "Avg_Inventory": 273.89,
+      "Inventory_Depletion_Days": 10,
+      "Daily_Avg_Units": 13512.0,
+      "Daily_Avg_Net_Rev": 662544.64
+    },
+    {
+      "Year_Month": "2023-10",
+      "Days": 31,
+      "Units_Sold": 425646,
+      "Net_Revenue": 20912915.55,
+      "Gross_Revenue": 23210850.07,
+      "Avg_Inventory": 278.21,
+      "Inventory_Depletion_Days": 18,
+      "Daily_Avg_Units": 13730.5,
+      "Daily_Avg_Net_Rev": 674610.18
+    },
+    {
+      "Year_Month": "2023-11",
+      "Days": 30,
+      "Units_Sold": 416126,
+      "Net_Revenue": 20711675.07,
+      "Gross_Revenue": 23059491.76,
+      "Avg_Inventory": 276.34,
+      "Inventory_Depletion_Days": 12,
+      "Daily_Avg_Units": 13870.9,
+      "Daily_Avg_Net_Rev": 690389.17
+    },
+    {
+      "Year_Month": "2023-12",
+      "Days": 31,
+      "Units_Sold": 418672,
+      "Net_Revenue": 20645509.99,
+      "Gross_Revenue": 22949878.4,
+      "Avg_Inventory": 270.61,
+      "Inventory_Depletion_Days": 19,
+      "Daily_Avg_Units": 13505.5,
+      "Daily_Avg_Net_Rev": 665984.19
+    }
+  ],
+  "hypothesis_tests": {
+    "discount_summary": [
+      {
+        "Discount_Pct": 0,
+        "Records": 14662,
+        "Avg_Units_Sold": 135.69,
+        "Median_Units_Sold": 106.0,
+        "IQR_Units_Sold": 153.0,
+        "Avg_Gross_Revenue": 7465.53,
+        "Avg_Net_Revenue": 7465.53,
+        "Total_Net_Revenue": 109459609.78,
+        "Total_Discount_Cost": 0.0
+      },
+      {
+        "Discount_Pct": 5,
+        "Records": 14591,
+        "Avg_Units_Sold": 136.57,
+        "Median_Units_Sold": 107.0,
+        "IQR_Units_Sold": 154.0,
+        "Avg_Gross_Revenue": 7550.06,
+        "Avg_Net_Revenue": 7172.55,
+        "Total_Net_Revenue": 104654709.13,
+        "Total_Discount_Cost": 5508149.33
+      },
+      {
+        "Discount_Pct": 10,
+        "Records": 14508,
+        "Avg_Units_Sold": 136.77,
+        "Median_Units_Sold": 108.0,
+        "IQR_Units_Sold": 154.0,
+        "Avg_Gross_Revenue": 7483.17,
+        "Avg_Net_Revenue": 6734.85,
+        "Total_Net_Revenue": 97709225.71,
+        "Total_Discount_Cost": 10856587.51
+      },
+      {
+        "Discount_Pct": 15,
+        "Records": 14624,
+        "Avg_Units_Sold": 136.66,
+        "Median_Units_Sold": 107.0,
+        "IQR_Units_Sold": 156.0,
+        "Avg_Gross_Revenue": 7542.85,
+        "Avg_Net_Revenue": 6411.43,
+        "Total_Net_Revenue": 93760688.17,
+        "Total_Discount_Cost": 16546011.3
+      },
+      {
+        "Discount_Pct": 20,
+        "Records": 14715,
+        "Avg_Units_Sold": 136.64,
+        "Median_Units_Sold": 108.0,
+        "IQR_Units_Sold": 154.0,
+        "Avg_Gross_Revenue": 7593.2,
+        "Avg_Net_Revenue": 6074.56,
+        "Total_Net_Revenue": 89387123.47,
+        "Total_Discount_Cost": 22346780.51
+      }
+    ],
+    "discount_anova_units": {
+      "F": 0.2358,
+      "p_value": 0.918308
+    },
+    "discount_anova_net_rev": {
+      "F": 99.9532,
+      "p_value": 5.235598062312066e-85
+    },
+    "discount_kruskal_units": {
+      "H": 1.6936,
+      "p_value": 0.791874
+    },
+    "discount_levene_units": {
+      "W": 0.335,
+      "p_value": 0.854543
+    },
+    "discount_kruskal_net_rev": {
+      "H": 286.8842,
+      "p_value": 7.304524581184562e-61
+    },
+    "discount_cluster_ols": {
+      "units_sold": [
+        {
+          "tier": "Disc_5",
+          "coef_vs_0pct": -0.745,
+          "cluster_se": 1.072,
+          "t_stat": -0.695,
+          "p_value": 0.488644
+        },
+        {
+          "tier": "Disc_10",
+          "coef_vs_0pct": 0.672,
+          "cluster_se": 1.092,
+          "t_stat": 0.615,
+          "p_value": 0.539715
+        },
+        {
+          "tier": "Disc_15",
+          "coef_vs_0pct": 0.006,
+          "cluster_se": 1.039,
+          "t_stat": 0.005,
+          "p_value": 0.995786
+        },
+        {
+          "tier": "Disc_20",
+          "coef_vs_0pct": -0.515,
+          "cluster_se": 1.053,
+          "t_stat": -0.489,
+          "p_value": 0.625828
+        }
+      ],
+      "net_revenue": [
+        {
+          "tier": "Disc_5",
+          "coef_vs_0pct": -392.974,
+          "cluster_se": 67.924,
+          "t_stat": -5.786,
+          "p_value": 0.0
+        },
+        {
+          "tier": "Disc_10",
+          "coef_vs_0pct": -736.369,
+          "cluster_se": 64.77,
+          "t_stat": -11.369,
+          "p_value": 0.0
+        },
+        {
+          "tier": "Disc_15",
+          "coef_vs_0pct": -1115.079,
+          "cluster_se": 61.147,
+          "t_stat": -18.236,
+          "p_value": 0.0
+        },
+        {
+          "tier": "Disc_20",
+          "coef_vs_0pct": -1484.223,
+          "cluster_se": 57.84,
+          "t_stat": -25.661,
+          "p_value": 0.0
+        }
+      ]
+    },
+    "discount_within_sku_store_month_20_vs_0": {
+      "paired_cells": 2396,
+      "mean_unit_diff": 1.739,
+      "t_stat": 1.252,
+      "p_value": 0.21076
+    },
+    "promo_ttest_units": {
+      "non_promo_mean": 136.505,
+      "promo_mean": 136.424,
+      "t_stat": 0.1011,
+      "p_value": 0.919479
+    },
+    "price_position_summary": [
+      {
+        "Price_Position": "At Parity",
+        "Records": 62,
+        "Avg_Units_Sold": 137.31,
+        "Avg_Net_Revenue": 7046.81,
+        "Total_Net_Revenue": 436902.17
+      },
+      {
+        "Price_Position": "Premium vs Competitor",
+        "Records": 36511,
+        "Avg_Units_Sold": 136.06,
+        "Avg_Net_Revenue": 6747.62,
+        "Total_Net_Revenue": 246362280.52
+      },
+      {
+        "Price_Position": "Undercutting Competitor",
+        "Records": 36527,
+        "Avg_Units_Sold": 136.87,
+        "Avg_Net_Revenue": 6794.21,
+        "Total_Net_Revenue": 248172173.57
+      }
+    ],
+    "weather_anova_units": {
+      "F": 2.3326,
+      "p_value": 0.071977
+    },
+    "season_anova_units": {
+      "F": 1.7184,
+      "p_value": 0.160789
+    },
+    "correlations": {
+      "units_ordered_vs_inventory_level": 0.0011,
+      "units_ordered_vs_units_sold": -0.0009,
+      "units_ordered_vs_shortage": 0.0045,
+      "inventory_level_vs_units_sold": 0.59,
+      "price_vs_units_sold": 0.0011,
+      "price_vs_competitor_pricing": 0.9939
+    },
+    "forecast_error_uniform_ks": {
+      "stat": 0.0032,
+      "p_value": 0.457755
+    }
+  },
+  "forecasting_feasibility": {
+    "train_rows": 60800,
+    "test_rows": 9200,
+    "train_date_range": "2022-01-31 to 2023-09-30",
+    "test_date_range": "2023-10-01 to 2023-12-31",
+    "inventory_dynamics": {
+      "corr_inventory_t_vs_ending_plus_ordered_t_minus_1": -0.00107,
+      "inventory_lag1_autocorr": -0.00676,
+      "inventory_level_ridge_holdout": {
+        "MAE": 113.016,
+        "RMSE": 130.448,
+        "R2": 0.00077
+      }
+    },
+    "models": {
+      "1_Historical_SKU_Store_Mean": {
+        "MAE": 88.521,
+        "RMSE": 108.189,
+        "R2": -0.00079
+      },
+      "2_Lagged_7Day_Rolling_Mean": {
+        "MAE": 93.482,
+        "RMSE": 115.662,
+        "R2": -0.14383
+      },
+      "3_Ridge_No_Inventory": {
+        "MAE": 88.439,
+        "RMSE": 108.134,
+        "R2": 0.00024
+      },
+      "4_HistGBR_No_Inventory": {
+        "MAE": 88.522,
+        "RMSE": 108.123,
+        "R2": 0.00044
+      },
+      "5_Ridge_With_Opening_Inventory": {
+        "MAE": 68.939,
+        "RMSE": 87.921,
+        "R2": 0.33906
+      },
+      "6_HistGBR_With_Opening_Inventory": {
+        "MAE": 68.998,
+        "RMSE": 88.063,
+        "R2": 0.33693
+      },
+      "7_Supplied_Demand_Forecast_Column": {
+        "MAE": 8.383,
+        "RMSE": 10.053,
+        "R2": 0.99136
+      }
+    },
+    "conclusion": "Without opening Inventory_Level, both Ridge (R2 = 0.00024) and HistGradientBoosting (R2 = 0.00044) perform identically to a naive historical SKU-Store mean, confirming zero temporal autocorrelation or market elasticity. Including day-t opening Inventory_Level lifts both Ridge (R2 = 0.339) and HistGBR (R2 = 0.337) identically because Units_Sold is bounded above by Inventory_Level (inventory-constrained sales realization, not unconstrained demand). Furthermore, Inventory_Level itself has zero continuity from t-1 (r = -0.0011, lag-1 R2 = 0.0008), so same-day stock cannot be forecast ahead of time for replenishment planning. Deploying an ML demand forecaster on this dataset is NOT justified."
+  }
+}
