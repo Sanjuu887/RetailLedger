@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local config & secrets
+config/config.local.yaml
+.env
+*.local.*
+
+# Database & local BI caches
+*.mdf
+*.ldf
+*.bak
+*.db
+*.sqlite
+powerbi/.pbi/localSettings.json
+powerbi/**/.pbi/
+powerbi/**/SecurityBindings
+powerbi/**/*.abf
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

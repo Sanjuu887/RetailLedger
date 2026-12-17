@@ -1,0 +1,33 @@
+Context_Key,Weather_Condition,Seasonality,Holiday_Promotion,Promo_Label
+1,Cloudy,Autumn,0,Regular Day
+2,Cloudy,Autumn,1,Promo/Holiday
+3,Rainy,Autumn,0,Regular Day
+4,Rainy,Autumn,1,Promo/Holiday
+5,Snowy,Autumn,0,Regular Day
+6,Snowy,Autumn,1,Promo/Holiday
+7,Sunny,Autumn,0,Regular Day
+8,Sunny,Autumn,1,Promo/Holiday
+9,Cloudy,Spring,0,Regular Day
+10,Cloudy,Spring,1,Promo/Holiday
+11,Rainy,Spring,0,Regular Day
+12,Rainy,Spring,1,Promo/Holiday
+13,Snowy,Spring,0,Regular Day
+14,Snowy,Spring,1,Promo/Holiday
+15,Sunny,Spring,0,Regular Day
+16,Sunny,Spring,1,Promo/Holiday
+17,Cloudy,Summer,0,Regular Day
+18,Cloudy,Summer,1,Promo/Holiday
+19,Rainy,Summer,0,Regular Day
+20,Rainy,Summer,1,Promo/Holiday
+21,Snowy,Summer,0,Regular Day
+22,Snowy,Summer,1,Promo/Holiday
+23,Sunny,Summer,0,Regular Day
+24,Sunny,Summer,1,Promo/Holiday
+25,Cloudy,Winter,0,Regular Day
+26,Cloudy,Winter,1,Promo/Holiday
+27,Rainy,Winter,0,Regular Day
+28,Rainy,Winter,1,Promo/Holiday
+29,Snowy,Winter,0,Regular Day
+30,Snowy,Winter,1,Promo/Holiday
+31,Sunny,Winter,0,Regular Day
+32,Sunny,Winter,1,Promo/Holiday

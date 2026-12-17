@@ -1,0 +1,18 @@
+# Example RetailLedger Configuration
+# Copy to config.local.yaml for environment-specific SQL Server credentials.
+# Never commit credentials or config.local.yaml to version control.
+
+database:
+  driver: "ODBC Driver 17 for SQL Server"
+  server: "localhost\\SQLEXPRESS"
+  database: "RetailLedgerDB"
+  trusted_connection: true
+  # username: ""
+  # password: ""
+
+pipeline:
+  raw_csv_path: "data/raw/retail_store_inventory.csv"
+  processed_dir: "data/processed"
+  figures_dir: "reports/figures"
+  overstock_forecast_multiplier: 2.0
+  partial_month_cutoff: "2024-01-01"
