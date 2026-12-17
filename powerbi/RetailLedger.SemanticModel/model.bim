@@ -1,0 +1,1625 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"dim_date\",\"dim_store\",\"dim_product\",\"dim_category\",\"dim_region\",\"dim_market_context\",\"fact_daily_inventory_sales\",\"_Measures\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "1"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "69800091-6c2e-4736-92ec-d8541f233ae6",
+        "fromColumn": "Date_Key",
+        "fromTable": "fact_daily_inventory_sales",
+        "toColumn": "Date_Key",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "3625b7a2-4b13-4b0f-8252-02ca6e87faf6",
+        "fromColumn": "Store_Key",
+        "fromTable": "fact_daily_inventory_sales",
+        "toColumn": "Store_Key",
+        "toTable": "dim_store"
+      },
+      {
+        "name": "76069b32-d115-42c1-b38d-9e5fdbcf4650",
+        "fromColumn": "Product_Key",
+        "fromTable": "fact_daily_inventory_sales",
+        "toColumn": "Product_Key",
+        "toTable": "dim_product"
+      },
+      {
+        "name": "e5c2bbde-69df-4977-b10e-834cdb1e4da8",
+        "fromColumn": "Category_Key",
+        "fromTable": "fact_daily_inventory_sales",
+        "toColumn": "Category_Key",
+        "toTable": "dim_category"
+      },
+      {
+        "name": "cbedbf54-b028-45ac-b1f4-3e0e85e0a9cb",
+        "fromColumn": "Region_Key",
+        "fromTable": "fact_daily_inventory_sales",
+        "toColumn": "Region_Key",
+        "toTable": "dim_region"
+      },
+      {
+        "name": "9a0e37c6-f45d-4923-b0e7-7b718a3d6da2",
+        "fromColumn": "Context_Key",
+        "fromTable": "fact_daily_inventory_sales",
+        "toColumn": "Context_Key",
+        "toTable": "dim_market_context"
+      },
+      {
+        "name": "aae1d216-043d-47bb-bb19-f0dd1c5051e9",
+        "fromColumn": "Date",
+        "fromTable": "fact_daily_inventory_sales",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_dae072d2-a45a-4491-a537-c5f76812c4f7"
+      }
+    ],
+    "sourceQueryCulture": "en-IN",
+    "tables": [
+      {
+        "name": "dim_date",
+        "columns": [
+          {
+            "name": "Date_Key",
+            "dataType": "int64",
+            "lineageTag": "77a17074-1f8d-4fcd-9278-d17d70866487",
+            "sourceColumn": "Date_Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Full_Date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "isKey": true,
+            "lineageTag": "861d9263-1cbb-470a-a258-f49e25089653",
+            "sourceColumn": "Full_Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "lineageTag": "e872947e-e85d-4c26-9275-a64e9a722ef3",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quarter",
+            "dataType": "int64",
+            "lineageTag": "559a4826-1bff-4830-9a01-9757844b41fa",
+            "sourceColumn": "Quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year_Quarter",
+            "dataType": "string",
+            "lineageTag": "b6e81b9a-5c85-40c2-9b9f-c9756ce22449",
+            "sourceColumn": "Year_Quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month_Number",
+            "dataType": "int64",
+            "lineageTag": "479d3c2c-f708-475e-a47f-51aeeb650d02",
+            "sourceColumn": "Month_Number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month_Name",
+            "dataType": "string",
+            "lineageTag": "5f6eedab-a819-454a-b65d-2105acca6873",
+            "sortByColumn": "Month_Number",
+            "sourceColumn": "Month_Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month_Short",
+            "dataType": "string",
+            "lineageTag": "12b313c2-3331-40b2-90c2-db221890413b",
+            "sourceColumn": "Month_Short",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year_Month",
+            "dataType": "string",
+            "lineageTag": "73ba23bd-a0b8-4635-9c03-851adc0bf7a5",
+            "sourceColumn": "Year_Month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Day_of_Month",
+            "dataType": "int64",
+            "lineageTag": "142d95b2-8cf6-418a-ab35-4308af44c491",
+            "sourceColumn": "Day_of_Month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Day_of_Week_Num",
+            "dataType": "int64",
+            "lineageTag": "316a3110-5324-400a-9e4a-b27dfbbe2275",
+            "sourceColumn": "Day_of_Week_Num",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Day_Name",
+            "dataType": "string",
+            "lineageTag": "85c225f8-450c-4cc5-a5df-c9268227f576",
+            "sourceColumn": "Day_Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Is_Weekend",
+            "dataType": "int64",
+            "lineageTag": "6edd9b73-fa8c-44f9-92b0-dab1fe594892",
+            "sourceColumn": "Is_Weekend",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Is_Complete_Month",
+            "dataType": "int64",
+            "lineageTag": "c35eee77-45be-496c-a486-0a6a748ac6a5",
+            "sourceColumn": "Is_Complete_Month",
+            "summarizeBy": "none"
+          }
+        ],
+        "dataCategory": "Time",
+        "lineageTag": "0d327976-c53d-40cc-9ad8-f7e0ef0c333f",
+        "partitions": [
+          {
+            "name": "dim_date",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\SANJU\\\\OneDrive\\\\Documents\\\\phase\\\\projects\\\\RetailLodger\\\\data\\\\processed\\\\dim_date.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"Date_Key\", Int64.Type}, {\"Full_Date\", type date}, {\"Year\", Int64.Type}, {\"Quarter\", Int64.Type}, {\"Year_Quarter\", type text}, {\"Month_Number\", Int64.Type}, {\"Month_Name\", type text}, {\"Month_Short\", type text}, {\"Year_Month\", type text}, {\"Day_of_Month\", Int64.Type}, {\"Day_of_Week_Num\", Int64.Type}, {\"Day_Name\", type text}, {\"Is_Weekend\", Int64.Type}, {\"Is_Complete_Month\", Int64.Type}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_store",
+        "columns": [
+          {
+            "name": "Store_Key",
+            "dataType": "int64",
+            "lineageTag": "0535493d-278b-4b8e-9a0b-7dc68c36aec9",
+            "sourceColumn": "Store_Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Store_ID",
+            "dataType": "string",
+            "lineageTag": "f4980d2b-e5fb-4c24-804f-7c4507ad4524",
+            "sourceColumn": "Store_ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Store_Name",
+            "dataType": "string",
+            "lineageTag": "0d1c2c6e-36e2-4ff9-8026-92fea0ce1702",
+            "sourceColumn": "Store_Name",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "3d9e5927-ae28-4755-82b2-1bae724c32eb",
+        "partitions": [
+          {
+            "name": "dim_store",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\SANJU\\\\OneDrive\\\\Documents\\\\phase\\\\projects\\\\RetailLodger\\\\data\\\\processed\\\\dim_store.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"Store_Key\", Int64.Type}, {\"Store_ID\", type text}, {\"Store_Name\", type text}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_product",
+        "columns": [
+          {
+            "name": "Product_Key",
+            "dataType": "int64",
+            "lineageTag": "567aa03c-d78c-4406-bc15-19586c769d29",
+            "sourceColumn": "Product_Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Product_ID",
+            "dataType": "string",
+            "lineageTag": "a3561610-78b4-4be2-8f7e-fd0e4d6b6bfc",
+            "sourceColumn": "Product_ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Product_Label",
+            "dataType": "string",
+            "lineageTag": "a27f38b7-fa34-4962-b4cd-751b67713c0d",
+            "sourceColumn": "Product_Label",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "c29d36ab-e2e0-499e-a703-e99456af22ce",
+        "partitions": [
+          {
+            "name": "dim_product",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\SANJU\\\\OneDrive\\\\Documents\\\\phase\\\\projects\\\\RetailLodger\\\\data\\\\processed\\\\dim_product.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"Product_Key\", Int64.Type}, {\"Product_ID\", type text}, {\"Product_Label\", type text}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_category",
+        "columns": [
+          {
+            "name": "Category_Key",
+            "dataType": "int64",
+            "lineageTag": "817c1dcd-c27d-4b31-b3a3-4fbe6493d3ef",
+            "sourceColumn": "Category_Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category_Name",
+            "dataType": "string",
+            "lineageTag": "e4f23e34-680a-4311-8f10-5c69877d7737",
+            "sourceColumn": "Category_Name",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "6301fc10-2248-444a-aa78-0a42d8af95de",
+        "partitions": [
+          {
+            "name": "dim_category",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\SANJU\\\\OneDrive\\\\Documents\\\\phase\\\\projects\\\\RetailLodger\\\\data\\\\processed\\\\dim_category.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"Category_Key\", Int64.Type}, {\"Category_Name\", type text}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_region",
+        "columns": [
+          {
+            "name": "Region_Key",
+            "dataType": "int64",
+            "lineageTag": "c39fb5cc-2ff0-44e3-b52d-cdb2e99f1113",
+            "sourceColumn": "Region_Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Region_Name",
+            "dataType": "string",
+            "lineageTag": "3cbf36d3-12be-46c6-8ffd-fe0f646b9015",
+            "sourceColumn": "Region_Name",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "09701e31-cb37-4e47-8938-069187758e19",
+        "partitions": [
+          {
+            "name": "dim_region",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\SANJU\\\\OneDrive\\\\Documents\\\\phase\\\\projects\\\\RetailLodger\\\\data\\\\processed\\\\dim_region.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"Region_Key\", Int64.Type}, {\"Region_Name\", type text}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_market_context",
+        "columns": [
+          {
+            "name": "Context_Key",
+            "dataType": "int64",
+            "lineageTag": "8d6e789c-65e1-4a53-a1cb-5182934a412d",
+            "sourceColumn": "Context_Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Weather_Condition",
+            "dataType": "string",
+            "lineageTag": "51a71b3d-0b56-4a02-a721-5ee182b692bd",
+            "sourceColumn": "Weather_Condition",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Seasonality",
+            "dataType": "string",
+            "lineageTag": "3d9d6abe-caf3-4589-b9f0-7132106276e1",
+            "sourceColumn": "Seasonality",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Holiday_Promotion",
+            "dataType": "int64",
+            "lineageTag": "30bc9d1d-cb12-4395-b764-1474bc8cdbc7",
+            "sourceColumn": "Holiday_Promotion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Promo_Label",
+            "dataType": "string",
+            "lineageTag": "7e08bdd8-c2bf-4a23-a23c-d1b0276072b6",
+            "sourceColumn": "Promo_Label",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "c576387e-faff-46f6-99cd-4fb2fef203a8",
+        "partitions": [
+          {
+            "name": "dim_market_context",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\SANJU\\\\OneDrive\\\\Documents\\\\phase\\\\projects\\\\RetailLodger\\\\data\\\\processed\\\\dim_market_context.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"Context_Key\", Int64.Type}, {\"Weather_Condition\", type text}, {\"Seasonality\", type text}, {\"Holiday_Promotion\", Int64.Type}, {\"Promo_Label\", type text}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_daily_inventory_sales",
+        "columns": [
+          {
+            "name": "Inventory_Fact_Key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "e9379347-3876-476a-abe7-9d6f91e2c480",
+            "sourceColumn": "Inventory_Fact_Key",
+            "summarizeBy": "count"
+          },
+          {
+            "name": "Date_Key",
+            "dataType": "int64",
+            "lineageTag": "28c3b2f8-7852-4ff0-bf92-997660bcae7b",
+            "sourceColumn": "Date_Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Store_Key",
+            "dataType": "int64",
+            "lineageTag": "fb529c16-c7c4-4109-bb31-3a33103282cf",
+            "sourceColumn": "Store_Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Product_Key",
+            "dataType": "int64",
+            "lineageTag": "c8d749a2-3504-46f1-9533-f4c3808037f8",
+            "sourceColumn": "Product_Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category_Key",
+            "dataType": "int64",
+            "lineageTag": "f7f38f7b-a714-4723-a5a5-b3d2b27abd5d",
+            "sourceColumn": "Category_Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Region_Key",
+            "dataType": "int64",
+            "lineageTag": "0d47d445-a9b9-4ac0-955d-962391279264",
+            "sourceColumn": "Region_Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Context_Key",
+            "dataType": "int64",
+            "lineageTag": "2c298432-fada-40b5-a04b-08874df705f1",
+            "sourceColumn": "Context_Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "b95e0e3d-0a3d-4043-bb28-cdb596b1818c",
+            "sourceColumn": "Date",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Date Hierarchy",
+                  "table": "LocalDateTable_dae072d2-a45a-4491-a537-c5f76812c4f7"
+                },
+                "isDefault": true,
+                "relationship": "aae1d216-043d-47bb-bb19-f0dd1c5051e9"
+              }
+            ]
+          },
+          {
+            "name": "Store_ID",
+            "dataType": "string",
+            "lineageTag": "3e0cdf74-c75c-47cf-b90b-81f890b0fd8e",
+            "sourceColumn": "Store_ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Product_ID",
+            "dataType": "string",
+            "lineageTag": "8a5104d4-acfe-45ae-98eb-14d9949bba68",
+            "sourceColumn": "Product_ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "lineageTag": "f33366b5-441c-45fe-9560-55267c9649c9",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Region",
+            "dataType": "string",
+            "lineageTag": "af3c0679-bbf3-4aa9-abba-8b0cb51232a0",
+            "sourceColumn": "Region",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Weather_Condition",
+            "dataType": "string",
+            "lineageTag": "00ac82a2-279e-4b0e-93c1-37f1e124c98e",
+            "sourceColumn": "Weather_Condition",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Seasonality",
+            "dataType": "string",
+            "lineageTag": "67057b61-7b8d-4570-b5f9-8e98c17df582",
+            "sourceColumn": "Seasonality",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Holiday_Promotion",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "d5220f82-570a-4c4a-8cb0-5f1df3132a9f",
+            "sourceColumn": "Holiday_Promotion",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Inventory_Level",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "aad759a8-f997-4478-8089-d7585dce00ab",
+            "sourceColumn": "Inventory_Level",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Units_Sold",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "70da6fb2-4dd1-4d25-a446-5457124b87f4",
+            "sourceColumn": "Units_Sold",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Units_Ordered",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "fe661c26-5151-4b87-a125-e1f04f27789a",
+            "sourceColumn": "Units_Ordered",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Ending_Inventory_Est",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "57ef61af-bc30-49f3-8d1f-bfb057c499d7",
+            "sourceColumn": "Ending_Inventory_Est",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Demand_Forecast",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "03d0a84b-5618-4a9f-922f-240c40593d69",
+            "sourceColumn": "Demand_Forecast",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Is_Negative_Forecast",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "d3609283-93e3-4f32-be10-8df00bbcf0e1",
+            "sourceColumn": "Is_Negative_Forecast",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Is_Zero_Forecast",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "be860d67-27e6-4d26-bf89-87a74c040462",
+            "sourceColumn": "Is_Zero_Forecast",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Is_Valid_Forecast",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "1c53bab0-9bc1-4677-bd59-22842abf9e8a",
+            "sourceColumn": "Is_Valid_Forecast",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Forecast_Validity_Status",
+            "dataType": "string",
+            "lineageTag": "8c67d229-8bcf-4c1f-98ca-9340c1d2ac4e",
+            "sourceColumn": "Forecast_Validity_Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Forecast_Error",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "b056c578-b99d-4fe6-8c67-9909bacd94b9",
+            "sourceColumn": "Forecast_Error",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Abs_Forecast_Error",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "1f044b0c-3210-4c9c-b6a7-c94b0b7d669e",
+            "sourceColumn": "Abs_Forecast_Error",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Forecast_Status",
+            "dataType": "string",
+            "lineageTag": "cc23f0d9-ccb9-4af5-8ef4-6117f25cb7e3",
+            "sourceColumn": "Forecast_Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Price",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "d55c20b0-baf5-482d-b8e4-90ee5ef9308e",
+            "sourceColumn": "Price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Discount_Pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "8925f19c-a4ab-47c7-918e-186d6e548055",
+            "sourceColumn": "Discount_Pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Net_Unit_Price",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "026b3292-26b1-48cf-a899-c564adb158ef",
+            "sourceColumn": "Net_Unit_Price",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Competitor_Pricing",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "b4f2a46d-d83c-490d-b1ab-172f4df30462",
+            "sourceColumn": "Competitor_Pricing",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Competitor_Price_Diff",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "e530bb0a-14f9-46ce-ba4f-ec8d834e8c87",
+            "sourceColumn": "Competitor_Price_Diff",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Net_Price_vs_Competitor",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "9ce1e8f1-e1f4-4f3c-bcbe-f6b5d609d512",
+            "sourceColumn": "Net_Price_vs_Competitor",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Price_Position",
+            "dataType": "string",
+            "lineageTag": "4035f7b8-b145-4004-a701-d03f38239c1b",
+            "sourceColumn": "Price_Position",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Gross_Revenue",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "7303f06d-d5c3-48a3-aa86-7e839b5b0422",
+            "sourceColumn": "Gross_Revenue",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Discount_Amount",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "0ae7bafa-a471-4c24-bbed-aca978baba99",
+            "sourceColumn": "Discount_Amount",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Net_Revenue",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "cb3ee5bc-6639-4775-950d-70dac77dd697",
+            "sourceColumn": "Net_Revenue",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Sell_Through_Rate",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "cae98842-0f8e-4b0a-8474-903d1b2fa778",
+            "sourceColumn": "Sell_Through_Rate",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Stock_Gap_vs_Forecast",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "3ca9494f-eea3-4582-8d17-e53352493962",
+            "sourceColumn": "Stock_Gap_vs_Forecast",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Shortage_Units",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "a0743e18-4760-4d7c-8057-4396ab608663",
+            "sourceColumn": "Shortage_Units",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Excess_Units",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "7056267c-85a0-4b8c-a4c8-6a63012181c2",
+            "sourceColumn": "Excess_Units",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Is_Inventory_Depletion_Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "ca7089bf-8804-4b4d-8a07-f6b6e9dbfa64",
+            "sourceColumn": "Is_Inventory_Depletion_Day",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Is_Zero_Sales_Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "417800fa-1d66-4829-94e8-1a9fa2f71ac1",
+            "sourceColumn": "Is_Zero_Sales_Day",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Stock_Health_Status",
+            "dataType": "string",
+            "lineageTag": "bbe16124-15de-48cd-8920-8f9f745a8b0a",
+            "sourceColumn": "Stock_Health_Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Is_Complete_Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "ee5cd9f7-a037-4419-b247-eb7800ef6ced",
+            "sourceColumn": "Is_Complete_Month",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "b554ebaa-dfd9-4526-87b3-78a12ec4032b",
+        "partitions": [
+          {
+            "name": "fact_daily_inventory_sales",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\SANJU\\\\OneDrive\\\\Documents\\\\phase\\\\projects\\\\RetailLodger\\\\data\\\\processed\\\\fact_daily_inventory_sales.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(PromotedHeaders, {{\"Inventory_Fact_Key\", Int64.Type}, {\"Date_Key\", Int64.Type}, {\"Store_Key\", Int64.Type}, {\"Product_Key\", Int64.Type}, {\"Category_Key\", Int64.Type}, {\"Region_Key\", Int64.Type}, {\"Context_Key\", Int64.Type}, {\"Date\", type date}, {\"Store_ID\", type text}, {\"Product_ID\", type text}, {\"Category\", type text}, {\"Region\", type text}, {\"Weather_Condition\", type text}, {\"Seasonality\", type text}, {\"Holiday_Promotion\", Int64.Type}, {\"Inventory_Level\", Int64.Type}, {\"Units_Sold\", Int64.Type}, {\"Units_Ordered\", Int64.Type}, {\"Ending_Inventory_Est\", Int64.Type}, {\"Demand_Forecast\", type number}, {\"Is_Negative_Forecast\", Int64.Type}, {\"Is_Zero_Forecast\", Int64.Type}, {\"Is_Valid_Forecast\", Int64.Type}, {\"Forecast_Validity_Status\", type text}, {\"Forecast_Error\", type number}, {\"Abs_Forecast_Error\", type number}, {\"Forecast_Status\", type text}, {\"Price\", type number}, {\"Discount_Pct\", Int64.Type}, {\"Net_Unit_Price\", type number}, {\"Competitor_Pricing\", type number}, {\"Competitor_Price_Diff\", type number}, {\"Net_Price_vs_Competitor\", type number}, {\"Price_Position\", type text}, {\"Gross_Revenue\", type number}, {\"Discount_Amount\", type number}, {\"Net_Revenue\", type number}, {\"Sell_Through_Rate\", type number}, {\"Stock_Gap_vs_Forecast\", type number}, {\"Shortage_Units\", type number}, {\"Excess_Units\", type number}, {\"Is_Inventory_Depletion_Day\", Int64.Type}, {\"Is_Zero_Sales_Day\", Int64.Type}, {\"Stock_Health_Status\", type text}, {\"Is_Complete_Month\", Int64.Type}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "columns": [
+          {
+            "name": "Measure_Placeholder",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "8a8a7b12-93f0-44bd-9be9-a39ac00f6151",
+            "sourceColumn": "Measure_Placeholder"
+          }
+        ],
+        "lineageTag": "ba67576e-08d5-48d1-8d0a-40e00e6d1e58",
+        "measures": [
+          {
+            "name": "Total Records",
+            "displayFolder": "01 Core Volume",
+            "expression": "COUNTROWS('fact_daily_inventory_sales')",
+            "formatString": "#,##0",
+            "lineageTag": "db053b77-16df-4b8f-9444-a3282f582ff7"
+          },
+          {
+            "name": "Total Units Sold",
+            "displayFolder": "01 Core Volume",
+            "expression": "SUM('fact_daily_inventory_sales'[Units_Sold])",
+            "formatString": "#,##0",
+            "lineageTag": "e02c6d45-b66a-40d8-a1fd-92a3164832cf"
+          },
+          {
+            "name": "Total Units Ordered",
+            "displayFolder": "01 Core Volume",
+            "expression": "SUM('fact_daily_inventory_sales'[Units_Ordered])",
+            "formatString": "#,##0",
+            "lineageTag": "d28b9375-2860-4dc6-9928-e7623fdbaf03"
+          },
+          {
+            "name": "Total Opening Inventory",
+            "displayFolder": "03 Inventory Health",
+            "expression": "SUM('fact_daily_inventory_sales'[Inventory_Level])",
+            "formatString": "#,##0",
+            "lineageTag": "90d3ca70-38c8-444b-8702-57d999dec381"
+          },
+          {
+            "name": "Avg Opening Inventory",
+            "displayFolder": "03 Inventory Health",
+            "expression": "AVERAGE('fact_daily_inventory_sales'[Inventory_Level])",
+            "formatString": "#,##0.0",
+            "lineageTag": "bba9c928-a5af-402c-abb5-66700c025a48"
+          },
+          {
+            "name": "Avg Daily Units Sold",
+            "displayFolder": "01 Core Volume",
+            "expression": "AVERAGE('fact_daily_inventory_sales'[Units_Sold])",
+            "formatString": "#,##0.0",
+            "lineageTag": "ca201f89-3cde-4520-a27c-661bbec8d1b8"
+          },
+          {
+            "name": "Avg Units Ordered",
+            "displayFolder": "03 Inventory Health",
+            "expression": "AVERAGE('fact_daily_inventory_sales'[Units_Ordered])",
+            "formatString": "#,##0.0",
+            "lineageTag": "61148020-04a2-45ec-ac74-b1703e3b2008"
+          },
+          {
+            "name": "Daily Avg Units Sold",
+            "displayFolder": "01 Core Volume",
+            "expression": "DIVIDE([Total Units Sold], DISTINCTCOUNT('dim_date'[Full_Date]), 0)",
+            "formatString": "#,##0",
+            "lineageTag": "1c0627ac-4050-45a1-9f35-8e2d274dd030"
+          },
+          {
+            "name": "Gross Revenue",
+            "displayFolder": "02 Commercial & Pricing",
+            "expression": "SUM('fact_daily_inventory_sales'[Gross_Revenue])",
+            "formatString": "$#,##0",
+            "lineageTag": "93943019-8a1c-4290-83fc-b5daa085d4cb"
+          },
+          {
+            "name": "Discount Leakage",
+            "displayFolder": "02 Commercial & Pricing",
+            "expression": "SUM('fact_daily_inventory_sales'[Discount_Amount])",
+            "formatString": "$#,##0",
+            "lineageTag": "4820ae0e-aa7f-405c-b790-1592fe847d32"
+          },
+          {
+            "name": "Net Revenue",
+            "displayFolder": "02 Commercial & Pricing",
+            "expression": "SUM('fact_daily_inventory_sales'[Net_Revenue])",
+            "formatString": "$#,##0",
+            "lineageTag": "f6965abe-636c-4d60-8283-a3fb2a012e57"
+          },
+          {
+            "name": "Discount Leakage %",
+            "displayFolder": "02 Commercial & Pricing",
+            "expression": "DIVIDE([Discount Leakage], [Gross Revenue], 0)",
+            "formatString": "0.00%",
+            "lineageTag": "6cd062b9-7fec-44e3-aa40-ca046e03b121"
+          },
+          {
+            "name": "Weighted Avg Net Price",
+            "displayFolder": "02 Commercial & Pricing",
+            "expression": "DIVIDE([Net Revenue], [Total Units Sold], 0)",
+            "formatString": "$#,##0.00",
+            "lineageTag": "416ce76f-ba8e-4a06-9756-0630cfa5535f"
+          },
+          {
+            "name": "Avg List Price",
+            "displayFolder": "02 Commercial & Pricing",
+            "expression": "AVERAGE('fact_daily_inventory_sales'[Price])",
+            "formatString": "$#,##0.00",
+            "lineageTag": "2679d4c9-7987-45e1-b4ec-6df7927e6fdc"
+          },
+          {
+            "name": "Avg Net Revenue per Record",
+            "displayFolder": "02 Commercial & Pricing",
+            "expression": "AVERAGE('fact_daily_inventory_sales'[Net_Revenue])",
+            "formatString": "$#,##0",
+            "lineageTag": "aec10c8b-871d-4dbc-89a5-7343436f7f6b"
+          },
+          {
+            "name": "Sell-Through %",
+            "displayFolder": "03 Inventory Health",
+            "expression": "DIVIDE([Total Units Sold], [Total Opening Inventory], 0)",
+            "formatString": "0.00%",
+            "lineageTag": "e9f0ca8f-c00f-46ff-9e33-b9fd02fc998d"
+          },
+          {
+            "name": "Inventory Depletion Days",
+            "displayFolder": "03 Inventory Health",
+            "expression": "SUM('fact_daily_inventory_sales'[Is_Inventory_Depletion_Day])",
+            "formatString": "#,##0",
+            "lineageTag": "0bf5e993-1e1f-4aa0-8689-05afadc3af55"
+          },
+          {
+            "name": "Understocked Days",
+            "displayFolder": "03 Inventory Health",
+            "expression": "CALCULATE(COUNTROWS('fact_daily_inventory_sales'), 'fact_daily_inventory_sales'[Stock_Health_Status] = \"Understocked (< Forecast)\")",
+            "formatString": "#,##0",
+            "lineageTag": "7cf2ff88-8b30-46a0-8d5d-4d8606363f89"
+          },
+          {
+            "name": "Shortage-Exposed Days",
+            "displayFolder": "03 Inventory Health",
+            "expression": "CALCULATE(COUNTROWS('fact_daily_inventory_sales'), 'fact_daily_inventory_sales'[Shortage_Units] > 0)",
+            "formatString": "#,##0",
+            "lineageTag": "14371497-cc3d-4e05-8531-2d34ccc04624"
+          },
+          {
+            "name": "Valid Forecast Records",
+            "displayFolder": "04 Forecast Audit",
+            "expression": "SUM('fact_daily_inventory_sales'[Is_Valid_Forecast])",
+            "formatString": "#,##0",
+            "lineageTag": "b1af9de9-ad05-48c8-8de4-5b3f16d06d33"
+          },
+          {
+            "name": "Zero Forecast Records",
+            "displayFolder": "04 Forecast Audit",
+            "expression": "SUM('fact_daily_inventory_sales'[Is_Zero_Forecast])",
+            "formatString": "#,##0",
+            "lineageTag": "339d7e8f-4b65-405c-8b2b-398d9b60e47b"
+          },
+          {
+            "name": "Invalid/Zero Forecast Records",
+            "displayFolder": "04 Forecast Audit",
+            "expression": "CALCULATE(COUNTROWS('fact_daily_inventory_sales'), 'fact_daily_inventory_sales'[Is_Valid_Forecast] = 0)",
+            "formatString": "#,##0",
+            "lineageTag": "71a7f325-a753-49ea-a37d-56a0fbf4ef3b"
+          },
+          {
+            "name": "Overstocked Share % (All Records)",
+            "displayFolder": "03 Inventory Health",
+            "expression": "DIVIDE(CALCULATE(COUNTROWS('fact_daily_inventory_sales'), 'fact_daily_inventory_sales'[Stock_Health_Status] = \"Overstocked (>2x Forecast)\"), [Total Records], 0)",
+            "formatString": "0.00%",
+            "lineageTag": "b3560d3d-4838-4681-bc43-584df694704c"
+          },
+          {
+            "name": "Overstocked Share % (Valid FC)",
+            "displayFolder": "03 Inventory Health",
+            "expression": "DIVIDE(CALCULATE(COUNTROWS('fact_daily_inventory_sales'), 'fact_daily_inventory_sales'[Stock_Health_Status] = \"Overstocked (>2x Forecast)\"), [Valid Forecast Records], 0)",
+            "formatString": "0.00%",
+            "lineageTag": "cfd177c0-fc07-43ec-8359-5b914983e6f2"
+          },
+          {
+            "name": "Estimated Shortage Units",
+            "displayFolder": "03 Inventory Health",
+            "expression": "SUM('fact_daily_inventory_sales'[Shortage_Units])",
+            "formatString": "#,##0",
+            "lineageTag": "346f122a-7b56-44c3-b3ed-1c451bb133e3"
+          },
+          {
+            "name": "Excess Units (Valid FC)",
+            "displayFolder": "03 Inventory Health",
+            "expression": "SUM('fact_daily_inventory_sales'[Excess_Units])",
+            "formatString": "#,##0",
+            "lineageTag": "4f178075-e2fc-4e58-bfa8-32648c2d9baa"
+          },
+          {
+            "name": "Forecast MAE",
+            "displayFolder": "04 Forecast Audit",
+            "expression": "AVERAGE('fact_daily_inventory_sales'[Abs_Forecast_Error])",
+            "formatString": "0.00",
+            "lineageTag": "ebe337ed-a9c9-4025-8215-ceb69475c234"
+          },
+          {
+            "name": "Forecast Mean Bias",
+            "displayFolder": "04 Forecast Audit",
+            "expression": "AVERAGE('fact_daily_inventory_sales'[Forecast_Error])",
+            "formatString": "+0.00;-0.00;0.00",
+            "lineageTag": "42c6eddd-3859-42c0-b3c7-5046fab5d1f2"
+          },
+          {
+            "name": "Over-Forecasted Share %",
+            "displayFolder": "04 Forecast Audit",
+            "expression": "DIVIDE(CALCULATE(COUNTROWS('fact_daily_inventory_sales'), 'fact_daily_inventory_sales'[Forecast_Status] = \"Over-Forecasted\"), [Total Records], 0)",
+            "formatString": "0.0%",
+            "lineageTag": "2a7d42d7-71e1-4a24-a2d2-3db3615cad1a"
+          },
+          {
+            "name": "Negative Forecast Records",
+            "displayFolder": "04 Forecast Audit",
+            "expression": "SUM('fact_daily_inventory_sales'[Is_Negative_Forecast])",
+            "formatString": "#,##0",
+            "lineageTag": "33724547-63c9-45b1-983e-84b2f7b20127"
+          },
+          {
+            "name": "Net Revenue MoM %",
+            "displayFolder": "02 Commercial & Pricing",
+            "expression": "VAR Curr = [Net Revenue] VAR Prev = CALCULATE([Net Revenue], DATEADD('dim_date'[Full_Date], -1, MONTH)) RETURN DIVIDE(Curr - Prev, Prev, BLANK())",
+            "formatString": "+0.0%;-0.0%;0.0%",
+            "lineageTag": "b2a28aa9-cde6-4a5b-bf47-e1cb9de50bab"
+          },
+          {
+            "name": "Store Revenue Rank",
+            "displayFolder": "02 Commercial & Pricing",
+            "expression": "RANKX(ALL('dim_store'[Store_ID]), [Net Revenue], , DESC, DENSE)",
+            "formatString": "0",
+            "lineageTag": "5b20376e-4a5f-4048-b5fb-389929f766a7"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = #table({\"Measure_Placeholder\"}, {{\"RetailLedger Measures\"}})",
+                "in",
+                "    Source"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DateTableTemplate_17167622-2796-468c-afc5-cbc86766cbe8",
+        "annotations": [
+          {
+            "name": "__PBI_TemplateDateTable",
+            "value": "true"
+          },
+          {
+            "name": "DefaultItem",
+            "value": "DateHierarchy"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "a8895cac-9e71-486b-b488-ba5639420bc8",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "e1fbf170-10c4-4a89-b5cb-913a98f5811f",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "280acd03-5bdd-4ee9-bf7b-d594b366dca8",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "90dbf1dc-efe0-4ab1-a32c-bfbb1decc87d",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "1d76e44e-7f05-4784-91a7-0bc05e05ffb7",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "4d2ed05e-9bad-4e3c-be20-a37a4731dcd4",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "fad251fb-1f2f-4b45-a85e-71b87bdedf14",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "0f4db0e7-f6fd-4d6d-8d55-bb3a8989f0d2",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "a2b2919c-49c4-4ccc-b2f9-aab6af5842cb",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "c3048396-aa01-4a75-9f9c-1217cedbc84f",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "134a7f5d-d152-4286-94be-a5c18b997870",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "c3581279-130e-41a4-92ab-4d48cbb90c7e"
+          }
+        ],
+        "isHidden": true,
+        "isPrivate": true,
+        "lineageTag": "64a5e84c-205d-4ea0-b484-96453aaa7ba9",
+        "partitions": [
+          {
+            "name": "DateTableTemplate_17167622-2796-468c-afc5-cbc86766cbe8",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(2015,1,1), Date(2015,1,1))",
+              "type": "calculated"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LocalDateTable_dae072d2-a45a-4491-a537-c5f76812c4f7",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "98262399-a06e-4a22-a523-fde9d8a09eed",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "81576caf-1ff2-4e7e-9652-e1084b0deb3d",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "34be3f53-191c-4d7a-934f-d5bf2e7d17c0",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "ffe44adb-db71-4bd3-9f9b-f2dd179b93a0",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "4c127742-d5f8-4d11-94d0-6d1550ec3598",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "3d0dfa0a-42cd-4dcb-8edc-634aa4f8ad1a",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "48154078-0f11-445a-8167-5f60ddb93f15",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "537d357e-e1a9-4fd9-865d-d7044659b019",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "34d696f8-c12c-4902-aedd-7d11985fc0f3",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "1cb17dcf-d782-45ae-909d-af455f43b95e",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "de7ee5ef-0d3d-46b0-be36-c58a9ac3b946",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "3fde32df-41f7-4c59-846e-ad5281165b0a"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "5951179c-6313-4bf9-8d1a-9812bbcc722d",
+        "partitions": [
+          {
+            "name": "LocalDateTable_dae072d2-a45a-4491-a537-c5f76812c4f7",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('fact_daily_inventory_sales'[Date])), 1, 1), Date(Year(MAX('fact_daily_inventory_sales'[Date])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "RetailLedger Corporate",
+  "dataColors": [
+    "#1B365D",
+    "#008080",
+    "#D95F43",
+    "#E69F00",
+    "#5C6B73",
+    "#2E6F95"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#1E293B",
+  "tableAccent": "#1B365D"
+}

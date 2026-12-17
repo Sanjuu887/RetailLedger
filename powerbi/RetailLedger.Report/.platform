@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "RetailLedger"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0b103087-d477-4d84-b3ed-e925f2775335"
+  }
+}

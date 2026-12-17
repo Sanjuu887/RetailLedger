@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "RetailLedger"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2e439e19-4b21-430d-a4ff-6388f4eb49a5"
+  }
+}
